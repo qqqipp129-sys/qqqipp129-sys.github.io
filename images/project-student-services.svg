@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1050" cy="80" r="260" fill="#ffffff" opacity="0.10"/><circle cx="90" cy="620" r="220" fill="#ffffff" opacity="0.08"/>
+<g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"><path d="M180 210l180-85 180 85-180 85z"/><path d="M255 250v85c0 35 47 60 105 60s105-25 105-60v-85"/><path d="M540 210v110"/></g>
+<text x="80" y="520" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Student Services Platform</text>
+<text x="80" y="580" font-family="Arial,sans-serif" font-size="30" fill="#ffffff" opacity="0.85">منصة خدمات الطلاب · PHP</text></svg>

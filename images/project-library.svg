@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#0ea5a4"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1050" cy="80" r="260" fill="#ffffff" opacity="0.10"/><circle cx="90" cy="620" r="220" fill="#ffffff" opacity="0.08"/>
+<g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"><path d="M180 300V140a30 30 0 0 1 30-30h150v220H210a30 30 0 0 0-30 30z"/><path d="M360 110h150a30 30 0 0 1 30 30v160a30 30 0 0 0-30-30H360z"/><path d="M360 110v220"/></g>
+<text x="80" y="520" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Electronic Library System</text>
+<text x="80" y="580" font-family="Arial,sans-serif" font-size="30" fill="#ffffff" opacity="0.85">نظام المكتبة الإلكترونية</text></svg>
